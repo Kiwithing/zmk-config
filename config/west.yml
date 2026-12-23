@@ -10,5 +10,9 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    - name: togkey_pads
+      url: https://github.com/togkey86/togkey_pads
+      revision: main
+      path: modules/togkey_pads
   self:
     path: config
